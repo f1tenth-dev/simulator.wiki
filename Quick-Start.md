@@ -29,7 +29,7 @@ user@ros-computer: cp -r autosim_ws/src/simulator/world/race_track .gazebo/model
 The above step needs to be completed only once, and the Gazebo simulator will be able to read the course information everytime the F1/10 simulator is launched. The user can now enter the following command in the terminal to launch the simulator for the first time:
 
 ```console
-user@ros-computer: roslaunch f1tenth-sim simulator.launch run_gazebo:=true
+user@ros-computer: roslaunch f1tenth-sim simulator.master run_gazebo:=true
 ```
 
 Notice the information on the terminal; if there are any errors during installation, they would be shown in a red font. Not all errors on the terminal are fatal and not all fatal errors are necessarily displayed on the terminal. The Gazebo window should eventually come up on the screen and you should be able to see the simulated environment. Use the mouse to navigate and get yourself familiar with the simulator.  
@@ -37,7 +37,7 @@ Notice the information on the terminal; if there are any errors during installat
 In order to proceed to the next part of the tutorial press `ctrl + c` to exit the current session.
 
 ## Keyboard Tele-Operation
-Keyboard teleoperation is the process of controlling the movement of the racecar using using computer's keyboard. The simulator release contains two teleoperation nodes meant to be ued with either a joystick game controller or the keyboard. This tutorial will focus only on the latter. For convenience, the keyboard teleoperation follows the conventional gaming control pattern `W-A-S-D` where W and S control forward and reverse velocities and A and D control steering position from left to right. The teleoperation node latches onto the control state of the car during the last recorded key stroke and makes this control state persist until a new command is recieved.
+Keyboard teleoperation is the process of controlling the movement of the racecar using using computer's keyboard. The simulator release contains two teleoperation nodes meant to be used with either a joystick game controller or the keyboard. This tutorial will focus only on the latter. For convenience, the keyboard teleoperation follows the conventional gaming control pattern `W-A-S-D` where W and S control forward and reverse velocities and A and D control steering position from left to right. The teleoperation node latches onto the control state of the car during the last recorded key stroke and makes this control state persist until a new command is received.
 
 To bring up the simulator with the keyboard teleoperation node, kill any other simulation or Gazebo session that is active and enter the following command in a new terminal:
 
